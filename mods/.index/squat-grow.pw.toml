@@ -1,0 +1,17 @@
+filename = 'squatgrow-neoforge-21.1.2+mc1.21.1.jar'
+name = 'Squat Grow (Shift / Twerk to grow plants)'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'squatgrow NeoForged 21.1.2+mc1.21.1'
+
+[download]
+hash = '0af904d853becad997edf56d802b034dc2ca127a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7170688
+project-id = 515698

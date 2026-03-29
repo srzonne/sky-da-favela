@@ -1,0 +1,17 @@
+filename = 'soulshards-1.21-1.3.15-neoforge.jar'
+name = 'CreeperHost Presents Soul Shards'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'soulshards-1.21-1.3.15-neoforge.jar'
+
+[download]
+hash = 'bac45d3f6e9690d73f2e7ace234dd8b7cf187c3e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6331055
+project-id = 551523

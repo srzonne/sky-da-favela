@@ -1,0 +1,17 @@
+filename = 'allthetweaks-1.21.1-2.9.1.jar'
+name = 'All The Tweaks'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'allthetweaks-1.21.1-2.9.1.jar'
+
+[download]
+hash = 'd0fcebdb449840c020671a10eb4e51fd7346c28b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7776883
+project-id = 364120

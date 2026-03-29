@@ -1,0 +1,17 @@
+filename = 'notenoughwands-1.21-7.0.3.jar'
+name = 'Not Enough Wands'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'NotEnoughWands - 1.21-7.0.3'
+
+[download]
+hash = 'ee2eda8201f57e1cb4858dad03db52062e304488'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5884272
+project-id = 235595

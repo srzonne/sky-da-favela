@@ -1,0 +1,17 @@
+filename = 'productivebees-1.21.1-13.13.1.jar'
+name = 'Productive Bees'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'productivebees-1.21.1-13.13.1.jar'
+
+[download]
+hash = 'd63d63bc0709b8187df2a69a669462f01f813a93'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7718174
+project-id = 377897

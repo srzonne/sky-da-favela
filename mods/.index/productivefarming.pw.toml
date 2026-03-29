@@ -1,0 +1,17 @@
+filename = 'productivefarming-1.21.1-0.5.2.jar'
+name = 'Productive Farming'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'productivefarming-1.21.1-0.5.2.jar'
+
+[download]
+hash = '8277bd447b89589c54eea1a91c76a689dcbecf12'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7612556
+project-id = 944463

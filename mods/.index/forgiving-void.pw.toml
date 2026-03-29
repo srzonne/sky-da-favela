@@ -1,0 +1,17 @@
+filename = 'forgivingvoid-neoforge-1.21.1-21.1.6.jar'
+name = 'Forgiving Void'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'forgivingvoid-neoforge-1.21.1-21.1.6.jar'
+
+[download]
+hash = '92b53e71689f29d1d6448dfc86f6e06d2f9a85a9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7458886
+project-id = 271009

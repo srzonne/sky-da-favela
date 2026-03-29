@@ -1,0 +1,17 @@
+filename = 'utilityvest-1.2.5.jar'
+name = 'Utility Vest'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Neoforge] Utility Vest 1.2.5-1.21.1'
+
+[download]
+hash = 'd070584d34f0f612f3f8f2a8a4b3be8369313dc1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7705732
+project-id = 1284144

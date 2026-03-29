@@ -1,0 +1,17 @@
+filename = 'integrateddynamics-1.21.1-neoforge-1.32.2.jar'
+name = 'Integrated Dynamics'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'integrateddynamics-1.21.1-neoforge-1.32.2.jar'
+
+[download]
+hash = '1590e49b00a53c0bdcad72b2068864a21b6939eb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7786223
+project-id = 236307

@@ -1,0 +1,17 @@
+filename = 'ModularBees-1.21.1-2.10-neoforge.jar'
+name = 'Modular Bees'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'ModularBees-1.21.1-2.10-neoforge.jar'
+
+[download]
+hash = 'fac1d0fafa9161a13ea3b28d09e947ea644e035e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7728768
+project-id = 1350380

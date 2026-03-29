@@ -1,0 +1,17 @@
+filename = 'pipe_connector-neoforge-0.5.26.jar'
+name = 'Pipe Connector'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'pipe_connector-neoforge-0.5.26.jar'
+
+[download]
+hash = '7b020966c87af7ee93bbd6c7fc8c56a555612ae2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7720552
+project-id = 846168

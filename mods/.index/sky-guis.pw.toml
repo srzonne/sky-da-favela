@@ -1,0 +1,17 @@
+filename = 'SkyGUIs-21.1.8.jar'
+name = 'Sky GUIs'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'SkyGUIs-21.1.8.jar'
+
+[download]
+hash = 'b88a127fdbc4c6d508640a384f7a13f23f7a3fcc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7282783
+project-id = 557696

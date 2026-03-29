@@ -1,0 +1,17 @@
+filename = 'enderio-8.2.3-beta.jar'
+name = 'Ender IO'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Ender IO - v8.2.3-beta'
+
+[download]
+hash = '1bbca21faa06f921309dbc57ee5dc5cc23369773'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7795630
+project-id = 64578

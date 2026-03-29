@@ -1,0 +1,17 @@
+filename = 'herbsandharvest-1.21.1-10.jar'
+name = "Mama's Herbs and Harvest"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'herbsandharvest-1.21.1-10.jar'
+
+[download]
+hash = 'eb17e9ca15c3c62d14411052b3a2083e96539ae3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7779707
+project-id = 1130473
